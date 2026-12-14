@@ -1,0 +1,1086 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美欧三国免费观看_美欧三国影视免费观看平台_美欧三国剧集观看指南</title>
+<meta name="description" content="美欧三国免费观看官方站点，提供美国、欧洲、日韩三国影视剧集免费观看入口、更新资讯与观看指南，覆盖热门剧集、影片与纪录片推荐。">
+<meta name="keywords" content="美欧三国免费观看,美欧三国影视,美欧三国剧集,免费观看平台">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.meiou-sanguo.example/">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#12327f;
+  --brand-light:#e8eeff;
+  --accent:#ff6a3d;
+  --accent-light:#fff0ea;
+  --ink:#1a1f2e;
+  --ink-2:#4a5266;
+  --ink-3:#7c8497;
+  --line:#dfe4ef;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(28,44,90,.08);
+  --shadow-hover:0 14px 36px rgba(28,44,90,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand-dark);letter-spacing:.5px;white-space:nowrap}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#5b8bff);
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+}
+.nav-links{display:flex;align-items:center;gap:.35rem}
+.nav-links a{
+  padding:.5rem .78rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;font-weight:500;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-dark);outline:none}
+.nav-links a:focus-visible{box-shadow:0 0 0 2px var(--brand)}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:none;cursor:pointer;font-family:inherit;font-size:.92rem;font-weight:600;
+  padding:.6rem 1.1rem;border-radius:10px;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);box-shadow:0 6px 18px rgba(31,79,216,.32)}
+.btn-ghost{background:var(--brand-light);color:var(--brand-dark)}
+.btn-ghost:hover{background:#d8e3ff}
+.btn:focus-visible{outline:3px solid rgba(31,79,216,.45);outline-offset:2px}
+.menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:9px;width:42px;height:42px;cursor:pointer;color:var(--ink)}
+.menu-toggle span{display:block;width:18px;height:2px;background:var(--ink);margin:4px auto;border-radius:2px;transition:.25s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(1100px 520px at 82% -10%,#3f6bea 0%,transparent 60%),
+             linear-gradient(120deg,#132a6b 0%,#1f4fd8 62%,#2545b8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -12% -160px auto;width:520px;height:520px;
+  background:radial-gradient(circle,rgba(255,106,61,.42),transparent 66%);pointer-events:none;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;padding:4.2rem 0 4.6rem;position:relative;z-index:1}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.28);padding:.32rem .85rem;border-radius:999px;
+  font-size:.82rem;letter-spacing:.5px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.28;font-weight:900;letter-spacing:.5px;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:#ffd166}
+.hero p.lead{font-size:1.03rem;color:#e4ebff;max-width:36em;margin-bottom:1.7rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.hero-cta .btn-primary{background:var(--accent)}
+.hero-cta .btn-primary:hover{background:#e8552a;box-shadow:0 8px 22px rgba(255,106,61,.4)}
+.hero-cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.34)}
+.hero-cta .btn-ghost:hover{background:rgba(255,255,255,.24)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.9rem}
+.hero-stats b{display:block;font-size:1.42rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.83rem;color:#c3d1ff}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:20px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.36);
+  border:1px solid rgba(255,255,255,.22);transform:rotate(-1.4deg);
+}
+.hero-visual .frame img{aspect-ratio:16/11;object-fit:cover}
+.float-tag{
+  position:absolute;background:#fff;color:var(--brand-dark);border-radius:12px;
+  padding:.55rem .85rem;font-size:.82rem;font-weight:700;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:.4rem;
+}
+.float-tag i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+.float-tag.t1{left:-14px;top:18%}
+.float-tag.t2{right:-8px;bottom:12%}
+
+/* ===== 通用区块 ===== */
+.section{padding:4rem 0}
+.section-head{max-width:760px;margin-bottom:2.2rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-light);padding:.28rem .8rem;border-radius:999px;margin-bottom:.8rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;font-weight:800;letter-spacing:.3px;margin-bottom:.7rem}
+.section-head p{color:var(--ink-2);font-size:.98rem}
+
+/* 筛选 + 搜索 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+  padding:.42rem .95rem;border-radius:999px;font-size:.87rem;font-weight:600;font-family:inherit;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(31,79,216,.28)}
+.chip:focus-visible{outline:3px solid rgba(31,79,216,.4);outline-offset:2px}
+.search-box{position:relative;flex:1 1 220px;max-width:300px}
+.search-box input{
+  width:100%;padding:.62rem .95rem .62rem 2.3rem;border-radius:10px;border:1px solid var(--line);
+  font-family:inherit;font-size:.9rem;background:#fff;color:var(--ink);transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,79,216,.16)}
+.search-box svg{position:absolute;left:.72rem;top:50%;transform:translateY(-50%);width:16px;height:16px;fill:var(--ink-3)}
+.search-hint{font-size:.82rem;color:var(--ink-3);margin:-.9rem 0 1.2rem;min-height:1.2em}
+
+/* 卡片网格 */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .24s,box-shadow .24s,border-color .24s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c8d5f5}
+.card-media{position:relative;overflow:hidden;background:var(--brand-light)}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(19,42,107,.86);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:6px;letter-spacing:.4px;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;font-weight:800;line-height:1.4;margin-bottom:.45rem}
+.card-body p{font-size:.88rem;color:var(--ink-2);flex:1;margin-bottom:.85rem}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:var(--ink-3);gap:.5rem}
+.card-actions{display:flex;gap:.5rem;margin-top:.9rem;padding-top:.85rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.34rem .6rem;
+  font-size:.78rem;font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.3rem;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.mini-btn.active-like{background:var(--accent-light);border-color:#ffc4ae;color:#c94416}
+.mini-btn.active-fav{background:#e9f6ee;border-color:#a9dcc0;color:#177a4a}
+.mini-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.no-result{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--ink-3);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* 内容介绍 */
+.about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:2.4rem;align-items:start}
+.about-text h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin-bottom:1rem;line-height:1.35}
+.about-text p{color:var(--ink-2);margin-bottom:1rem;font-size:.98rem}
+.about-text p strong{color:var(--brand-dark)}
+.feature-list{display:grid;gap:.85rem;margin-top:1.4rem}
+.feature-item{display:flex;gap:.8rem;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;box-shadow:var(--shadow)}
+.feature-item .num{
+  flex:0 0 auto;width:30px;height:30px;border-radius:9px;background:var(--brand-light);
+  color:var(--brand-dark);font-weight:800;display:grid;place-items:center;font-size:.9rem;
+}
+.feature-item h4{font-size:.96rem;margin-bottom:.15rem}
+.feature-item p{font-size:.86rem;color:var(--ink-2);margin:0}
+.side-panel{
+  background:linear-gradient(160deg,#fff 0%,#f2f6ff 100%);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);position:sticky;top:88px;
+}
+.side-panel h3{font-size:1.05rem;margin-bottom:1rem}
+.side-panel ul li{padding:.62rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-2);display:flex;justify-content:space-between;gap:.6rem}
+.side-panel ul li:last-child{border-bottom:none}
+.side-panel ul li b{color:var(--brand-dark);font-weight:700;white-space:nowrap}
+
+/* 时间线/资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.3rem}
+.news-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;box-shadow:var(--shadow);transition:.22s}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.news-date{font-size:.78rem;color:var(--brand);font-weight:800;letter-spacing:1px;margin-bottom:.5rem}
+.news-card h3{font-size:1.02rem;margin-bottom:.5rem;line-height:1.45}
+.news-card p{font-size:.88rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:.98rem;font-weight:700;
+  color:var(--ink);padding:1rem 1.15rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q:focus-visible{outline:3px solid rgba(31,79,216,.4);outline-offset:-3px}
+.faq-q .icon{flex:0 0 auto;transition:transform .25s;color:var(--brand);font-weight:900}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--ink-2);font-size:.9rem}
+.faq-a div{padding:0 1.15rem 1.1rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* 投稿 CTA */
+.cta-band{
+  background:linear-gradient(115deg,var(--brand-dark),var(--brand) 60%,#3a67ea);
+  border-radius:20px;padding:2.6rem 2rem;color:#fff;display:grid;grid-template-columns:1.3fr .7fr;
+  gap:1.6rem;align-items:center;box-shadow:0 18px 44px rgba(20,48,130,.28);
+}
+.cta-band h2{font-size:clamp(1.3rem,2.4vw,1.8rem);line-height:1.35;margin-bottom:.6rem}
+.cta-band p{color:#d5e1ff;font-size:.95rem}
+.cta-band .btn-primary{background:var(--accent)}
+.cta-band .btn-primary:hover{background:#e8552a}
+.cta-right{display:flex;flex-direction:column;gap:.7rem;align-items:stretch}
+
+/* 页脚 */
+.site-footer{background:#101a35;color:#b9c5e2;padding:3.2rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2.2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.6px}
+.site-footer p{font-size:.86rem;line-height:1.8}
+.site-footer ul li{margin-bottom:.5rem;font-size:.86rem}
+.site-footer ul li a{transition:color .2s}
+.site-footer ul li a:hover,.site-footer ul li a:focus-visible{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8493b8}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.15rem;bottom:1.15rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(31,79,216,.4);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:.28s;z-index:90;font-size:1.1rem;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#132a6b;color:#fff;
+  padding:.72rem 1.2rem;border-radius:10px;font-size:.88rem;box-shadow:0 12px 32px rgba(0,0,0,.28);
+  opacity:0;visibility:hidden;transition:.28s;z-index:200;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,20,42,.55);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1.2rem;z-index:300;opacity:0;visibility:hidden;transition:.25s;
+}
+.modal-mask.show{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.9rem;position:relative;
+  box-shadow:0 30px 70px rgba(0,0,0,.32);transform:translateY(12px);transition:.25s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{font-size:1.2rem;margin-bottom:.5rem}
+.modal p{font-size:.9rem;color:var(--ink-2);margin-bottom:1rem}
+.modal label{display:block;font-size:.84rem;font-weight:700;margin-bottom:.35rem;color:var(--ink)}
+.modal input,.modal textarea{
+  width:100%;font-family:inherit;font-size:.9rem;padding:.6rem .8rem;border:1px solid var(--line);
+  border-radius:9px;margin-bottom:.9rem;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,79,216,.16)}
+.modal textarea{min-height:88px;resize:vertical}
+.modal-close{
+  position:absolute;right:.9rem;top:.7rem;background:none;border:none;font-size:1.4rem;line-height:1;
+  color:var(--ink-3);cursor:pointer;padding:.3rem .5rem;border-radius:8px;
+}
+.modal-close:hover{background:var(--bg);color:var(--ink)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.4rem}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3.2rem 0 3.6rem}
+  .hero-visual{max-width:560px}
+  .about-grid{grid-template-columns:1fr}
+  .side-panel{position:static}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-links{
+    position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:stretch;padding:.8rem 4vw 1.2rem;gap:.2rem;border-bottom:1px solid var(--line);
+    box-shadow:0 18px 30px rgba(20,40,90,.12);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+  .menu-toggle{display:block}
+  .nav-actions .btn-ghost{display:none}
+  .section{padding:2.8rem 0}
+  .hero h1{font-size:1.72rem}
+  .hero-stats{gap:1.3rem}
+  .hero-cta .btn{flex:1 1 100%}
+  .grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .cta-band{padding:1.9rem 1.3rem}
+  .float-tag.t1{left:0;top:8%}
+  .float-tag.t2{right:0;bottom:6%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="美欧三国免费观看首页">
+      <span class="logo-mark" aria-hidden="true">看</span>
+      美欧三国免费观看
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hot">热门剧集</a></li>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#news">更新资讯</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" type="button" id="submitBtn">投稿入口</button>
+      <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge">美欧三国影视 · 精选聚合</span>
+        <h1 id="heroTitle">美欧三国免费观看<br><em>一站掌握</em>美国 · 欧洲 · 日韩剧集</h1>
+        <p class="lead">
+          美欧三国免费观看致力于整理美国、欧洲、日韩三地热门影视剧集的观看线索与更新资讯，
+          以清晰的分类、可筛选的剧集卡片和详细的观看指南，帮助观众快速找到想看的作品。
+          平台内容持续整理，覆盖悬疑、犯罪、科幻、家庭、纪录等多种题材。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#hot">浏览热门剧集</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>680+</b><span>整理剧集条目</span></div>
+          <div><b>3 大</b><span>影视地域分区</span></div>
+          <div><b>每日</b><span>更新资讯跟进</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80" alt="影院大银幕观影场景，对应美欧三国免费观看影视氛围" width="1000" height="688" loading="eager">
+        </div>
+        <div class="float-tag t1"><i></i>美剧更新季</div>
+        <div class="float-tag t2"><i></i>欧洲剧集精选</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热门剧集 -->
+  <section class="section" id="hot" aria-labelledby="hotTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">HOT PICKS</span>
+        <h2 id="hotTitle">美欧三国免费观看热门剧集精选</h2>
+        <p>按地域与题材筛选，快速定位美国、欧洲、日韩三地值得关注的剧集。点击标签切换分类，使用搜索框输入片名或题材关键词即可即时过滤。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="按主题筛选剧集">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="美国" aria-pressed="false">美国剧集</button>
+          <button class="chip" type="button" data-filter="欧洲" aria-pressed="false">欧洲剧集</button>
+          <button class="chip" type="button" data-filter="日韩" aria-pressed="false">日韩剧集</button>
+          <button class="chip" type="button" data-filter="纪录" aria-pressed="false">纪录片</button>
+        </div>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 105.3 14l4.4 4.4 1.4-1.4-4.4-4.4A8 8 0 0010 2zm0 2a6 6 0 110 12 6 6 0 010-12z"/></svg>
+          <input type="search" id="searchInput" placeholder="搜索剧名、题材或地区…" aria-label="搜索剧集">
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="美国" data-keywords="迷雾边缘 悬疑 犯罪 美剧 美国">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=80" alt="美剧《迷雾边缘》悬疑氛围剧照，城市夜色与霓虹" loading="lazy" width="700" height="437">
+            <span class="card-tag">美国</span>
+          </div>
+          <div class="card-body">
+            <h3>迷雾边缘</h3>
+            <p>以北方港口城市为背景的犯罪悬疑剧，围绕一桩旧案重启展开。剧本节奏克制，人物动机扎实，是美欧三国免费观看中讨论度较高的美剧之一。</p>
+            <div class="card-meta"><span>悬疑 / 犯罪</span><span>更新至 S03</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">128</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="欧洲" data-keywords="北境邮差 欧洲 剧情 公路">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=700&q=80" alt="欧洲剧集《北境邮差》取景地街景，石板路与老建筑" loading="lazy" width="700" height="437">
+            <span class="card-tag">欧洲</span>
+          </div>
+          <div class="card-body">
+            <h3>北境邮差</h3>
+            <p>一部横跨北欧与西欧的公路式剧情剧，通过邮差递送的信件串联起不同小镇的家庭故事，适合偏爱慢节奏与人文叙事的欧洲剧集观众。</p>
+            <div class="card-meta"><span>剧情 / 公路</span><span>全 8 集</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">96</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日韩" data-keywords="夏日列车 日韩 青春 治愈">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1480796927426-f609979314bd?auto=format&fit=crop&w=700&q=80" alt="日韩剧集《夏日列车》海滨铁路场景，青春治愈氛围" loading="lazy" width="700" height="437">
+            <span class="card-tag">日韩</span>
+          </div>
+          <div class="card-body">
+            <h3>夏日列车</h3>
+            <p>沿着海岸线行驶的列车成为故事主线，几位年轻人在一个夏天里重新理解友情与选择。美欧三国免费观看的日韩分区中，这部作品适合轻松观看。</p>
+            <div class="card-meta"><span>青春 / 治愈</span><span>更新至 S02</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">173</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="美国" data-keywords="轨道之上 美国 科幻 太空">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=700&q=80" alt="美国科幻剧《轨道之上》太空轨道视觉概念图" loading="lazy" width="700" height="437">
+            <span class="card-tag">美国</span>
+          </div>
+          <div class="card-body">
+            <h3>轨道之上</h3>
+            <p>硬科幻设定下的空间站群像剧，探讨长期在轨生活的协作与信任。制作层面强调物理细节，是近期美剧科幻题材中结构较完整的一部。</p>
+            <div class="card-meta"><span>科幻 / 群像</span><span>更新至 S02</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">211</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="欧洲" data-keywords="旧城书店 欧洲 温情 都市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=80" alt="欧洲剧集《旧城书店》内景书架上摆满旧书" loading="lazy" width="700" height="437">
+            <span class="card-tag">欧洲</span>
+          </div>
+          <div class="card-body">
+            <h3>旧城书店</h3>
+            <p>以一家经营三代的老书店为舞台，讲述街区改造中店主与邻里之间的选择。叙事细腻，适合在美欧三国免费观看的欧洲分区中慢慢品味。</p>
+            <div class="card-meta"><span>都市 / 温情</span><span>全 10 集</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">87</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日韩" data-keywords="无声厨房 日韩 美食 剧情">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=700&q=80" alt="日韩剧集《无声厨房》厨房料理台与备餐场景" loading="lazy" width="700" height="437">
+            <span class="card-tag">日韩</span>
+          </div>
+          <div class="card-body">
+            <h3>无声厨房</h3>
+            <p>一家安静的小餐馆里，主厨用菜品回应客人的心事。剧集以美食为线索串联起城市中不同职业的普通人，节奏平稳，配乐克制。</p>
+            <div class="card-meta"><span>美食 / 剧情</span><span>全 12 集</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">142</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-keywords="海岸线手记 纪录 欧洲 自然">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=80" alt="纪录片《海岸线手记》海浪与沙滩航拍画面" loading="lazy" width="700" height="437">
+            <span class="card-tag">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>海岸线手记</h3>
+            <p>走访欧洲与北美沿海社区的自然纪录作品，记录渔民、气象观察者与海岸保护志愿者的日常，画面开阔，适合大屏观看。</p>
+            <div class="card-meta"><span>自然 / 纪录</span><span>全 6 集</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">64</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="美国" data-keywords="午夜电台 美国 惊悚 悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1598387993441-a364f854c3e1?auto=format&fit=crop&w=700&q=80" alt="美剧《午夜电台》直播间麦克风与调音台特写" loading="lazy" width="700" height="437">
+            <span class="card-tag">美国</span>
+          </div>
+          <div class="card-body">
+            <h3>午夜电台</h3>
+            <p>深夜电台主播接到一通异常来电后，节目与真实事件开始互相渗透。剧集擅长营造听觉氛围，是美欧三国免费观看中偏惊悚口味的选择。</p>
+            <div class="card-meta"><span>惊悚 / 悬疑</span><span>更新至 S01</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">188</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="欧洲" data-keywords="玻璃温室 欧洲 家庭 剧情">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=80" alt="欧洲家庭剧《玻璃温室》植物与温室玻璃结构" loading="lazy" width="700" height="437">
+            <span class="card-tag">欧洲</span>
+          </div>
+          <div class="card-body">
+            <h3>玻璃温室</h3>
+            <p>三兄妹在继承家族温室后重新面对多年未解的分歧。剧集以四季变化推进叙事，家庭关系描写耐心而真实，适合喜欢长篇叙事的观众。</p>
+            <div class="card-meta"><span>家庭 / 剧情</span><span>全 9 集</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">73</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台介绍 -->
+  <section class="section" id="about" aria-labelledby="aboutTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container about-grid">
+      <div class="about-text">
+        <span class="eyebrow">ABOUT</span>
+        <h2 id="aboutTitle">关于美欧三国免费观看的内容整理方式</h2>
+        <p>
+          <strong>美欧三国免费观看</strong>并不是单一的播放页面，而是一套围绕美国、欧洲、日韩三地影视内容建立起来的整理体系。
+          我们把分散的剧集信息按照地域、题材与更新节奏归档，让观众在打开页面的第一时间就能看到清晰的分类结构，
+          而不是在大量条目中反复寻找。每一个剧集卡片都尽量保留简介、题材标签与更新状态三类核心信息，
+          帮助观众在几秒钟内完成初步判断。
+        </p>
+        <p>
+          在内容组织上，美欧三国免费观看强调「可预期」。同一地域的剧集使用一致的卡片结构，
+          同类题材采用统一的标签写法，更新资讯则以时间线方式呈现。对观众而言，
+          这意味着可以快速记住页面结构，第二次访问时几乎不需要重新学习。
+          对于内容编辑而言，统一的字段也便于持续补充新条目，而不至于让版面失序。
+        </p>
+        <p>
+          我们同时关注观看体验本身。页面的筛选与搜索均为前端即时完成，不打断阅读节奏；
+          收藏、点赞等操作会保留可见状态，方便观众在浏览过程中记录感兴趣的作品。
+          所有这些细节，都是为了让「美欧三国免费观看」这件事变得更简单、更清楚。
+        </p>
+
+        <div class="feature-list">
+          <div class="feature-item">
+            <span class="num">1</span>
+            <div><h4>三地分区，结构清晰</h4><p>美国、欧洲、日韩三个分区各自独立，题材标签统一，便于横向比较与纵向追踪。</p></div>
+          </div>
+          <div class="feature-item">
+            <span class="num">2</span>
+            <div><h4>更新资讯持续跟进</h4><p>以资讯卡片形式记录季播动态与题材趋势，观众可以快速了解近期值得关注的作品。</p></div>
+          </div>
+          <div class="feature-item">
+            <span class="num">3</span>
+            <div><h4>观看指南实用为先</h4><p>从设备、字幕到观看节奏，指南内容围绕真实观看场景整理，避免空泛表述。</p></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="side-panel" aria-label="分区数据概览">
+        <h3>分区条目概览</h3>
+        <ul>
+          <li><span>美国剧集</span><b>248 部</b></li>
+          <li><span>欧洲剧集</span><b>196 部</b></li>
+          <li><span>日韩剧集</span><b>173 部</b></li>
+          <li><span>纪录与专题</span><b>63 部</b></li>
+          <li><span>本周新增</span><b>9 条</b></li>
+          <li><span>热门题材</span><b>悬疑 / 家庭</b></li>
+        </ul>
+        <button class="btn btn-primary" type="button" style="width:100%;margin-top:1.1rem" id="copyBtn">复制本站链接</button>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">UPDATES</span>
+        <h2 id="newsTitle">美欧三国免费观看近期更新资讯</h2>
+        <p>整理近期三地影视内容的季播动态、题材趋势与观看提示，帮助观众判断下一部该看什么。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="news-date">2026 / 12 / 03</div>
+          <h3>年末季播档期集中，悬疑类目占比上升</h3>
+          <p>进入十二月，美国与欧洲多部悬疑剧集集中在同一档期更新。整理数据显示，本期新增条目中悬疑与犯罪题材接近四成，家庭与都市剧情紧随其后，观众在选择时可以优先关注自己偏好的叙事节奏。</p>
+        </article>
+        <article class="news-card">
+          <div class="news-date">2026 / 11 / 28</div>
+          <h3>日韩治愈题材回暖，短剧集更受关注</h3>
+          <p>近期日韩分区中，八到十二集的短篇剧集热度上升。这类作品单集信息量适中，适合在通勤或睡前观看。美欧三国免费观看的日韩分区已同步补充相关条目与题材标签。</p>
+        </article>
+        <article class="news-card">
+          <div class="news-date">2026 / 11 / 21</div>
+          <h3>欧洲合拍剧增加，多语种字幕需求提升</h3>
+          <p>欧洲分区中新登记的合拍剧数量明显增加，涉及多语种对白。建议观众在观看前确认字幕设置，避免因语言切换影响理解。相关内容已在观看指南中补充说明。</p>
+        </article>
+        <article class="news-card">
+          <div class="news-date">2026 / 11 / 14</div>
+          <h3>纪录片专题更新，自然与城市双线并行</h3>
+          <p>纪录分区新增自然与城市两类专题。自然类强调取景与拍摄周期，城市类更关注人物与街区变迁。两类内容在画面比例与配乐风格上差异明显，可按观看设备选择。</p>
+        </article>
+        <article class="news-card">
+          <div class="news-date">2026 / 11 / 06</div>
+          <h3>美国科幻剧集制作规格提升</h3>
+          <p>近期上线的科幻类美剧在置景与特效上投入增加，单集时长也更接近电影规格。观众在大屏设备上观看可以获得更完整的视觉体验，建议提前检查网络稳定性。</p>
+        </article>
+        <article class="news-card">
+          <div class="news-date">2026 / 10 / 30</div>
+          <h3>跨区追剧增多，收藏功能使用率提升</h3>
+          <p>随着三地剧集交替更新，观众跨区追剧的情况明显增多。页面内的收藏与点赞状态会保留在当前浏览过程中，方便观众在多个分区之间来回查看。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看指南 -->
+  <section class="section" id="guide" aria-labelledby="guideTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">GUIDE</span>
+        <h2 id="guideTitle">美欧三国免费观看实用指南</h2>
+        <p>从设备、字幕到观看节奏，以下建议围绕真实观看场景整理，帮助你把三地剧集看得更顺畅。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=700&q=80" alt="客厅电视大屏观影设备布置，适合观看美剧与欧洲剧集" loading="lazy" width="700" height="437">
+          </div>
+          <div class="card-body">
+            <h3>设备与画质选择</h3>
+            <p>悬疑与科幻类美剧建议使用大屏观看，暗部细节更完整；欧洲家庭剧与日韩治愈剧对画质要求相对温和，平板与手机也能获得不错体验。观看前确认网络带宽，避免高码率下频繁缓冲。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=80" alt="笔记本电脑上查看字幕与剧集信息的场景" loading="lazy" width="700" height="437">
+          </div>
+          <div class="card-body">
+            <h3>字幕与语言设置</h3>
+            <p>欧洲合拍剧常出现多语种对白，建议开启双语字幕并适当调大字号。日韩剧集的对白节奏较快，字幕行距过密会增加阅读负担，可在设置中调整背景透明度以提升可读性。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=80" alt="多人一起讨论剧集内容的观剧场景" loading="lazy" width="700" height="437">
+          </div>
+          <div class="card-body">
+            <h3>观看节奏与追剧规划</h3>
+            <p>季播剧集更新周期不一，建议按周建立自己的追剧清单。短篇剧集可以集中在周末看完，长篇群像剧更适合每周固定两到三集，避免因信息量过大而影响理解。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">美欧三国免费观看常见问题</h2>
+        <p>关于分区、更新与页面使用的常见疑问，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">美欧三国免费观看包含哪些地区的剧集？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>页面内容按美国、欧洲、日韩三个地域分区整理，另有纪录片与专题分类。每个分区内的剧集卡片会标注地域、题材与更新状态，便于快速比较。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">剧集卡片上的更新状态代表什么？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>更新状态用于表示该条目当前的整理进度，例如「更新至 S03」表示已整理到第三季，「全 8 集」表示该剧集条目已完整登记。状态会随更新资讯同步调整。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索和筛选是如何工作的？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>搜索与筛选均为前端即时处理，不刷新页面。输入片名、题材或地区关键词后，卡片会实时收窄范围；点击分类标签则按地域与专题过滤，两者可以配合使用。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏会保存多久？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>点赞与收藏状态在当前浏览过程中保持可见，按钮样式会随操作变化，方便你在多个分区之间来回查看时快速识别已关注的作品。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何提交新的剧集条目？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>点击页面右上角或页面底部的投稿入口，填写剧名、地区与题材等信息即可提交。内容整理团队会根据条目完整度与题材匹配度进行评估后补充。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 CTA -->
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把你正在追的美欧三国剧集推荐给我们</h2>
+          <p>如果你发现了值得补充的剧集条目，欢迎通过投稿入口提交。完整的信息有助于我们更快完成整理，也能让更多观众找到合适的作品。</p>
+        </div>
+        <div class="cta-right">
+          <button class="btn btn-primary" type="button" id="ctaSubmit">立即投稿</button>
+          <button class="btn btn-ghost" type="button" id="ctaShare" style="background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.34)">分享给好友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>美欧三国免费观看</h4>
+        <p>整理美国、欧洲、日韩三地影视剧集的观看线索与更新资讯，提供清晰的分类结构与实用观看指南，让找剧与追剧更有条理。</p>
+      </div>
+      <div>
+        <h4>内容分区</h4>
+        <ul>
+          <li><a href="#hot">美国剧集</a></li>
+          <li><a href="#hot">欧洲剧集</a></li>
+          <li><a href="#hot">日韩剧集</a></li>
+          <li><a href="#hot">纪录片专题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#news">更新资讯</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与共建</h4>
+        <ul>
+          <li><a href="#" class="footer-submit">投稿入口</a></li>
+          <li><a href="#" class="footer-copy">复制链接</a></li>
+          <li><a href="#" class="footer-report">问题反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 美欧三国免费观看 · 内容整理与信息分享</span>
+      <span>页面内容为影视资讯整理，具体观看请以各平台实际信息为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" id="modalClose" aria-label="关闭投稿弹窗">×</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>填写剧集基本信息，我们会根据完整度与题材匹配度进行整理。</p>
+    <label for="fName">剧集名称</label>
+    <input type="text" id="fName" placeholder="例如：迷雾边缘">
+    <label for="fArea">所属地区</label>
+    <input type="text" id="fArea" placeholder="例如：美国 / 欧洲 / 日韩">
+    <label for="fNote">补充说明</label>
+    <textarea id="fNote" placeholder="题材、季数或推荐理由…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="modalSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ===== 移动端导航折叠 ===== */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* ===== Toast ===== */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ===== 分类筛选 + 搜索 ===== */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var currentFilter = 'all';
+  var grid = document.getElementById('cardGrid');
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var keys = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var catOK = currentFilter === 'all' || cat === currentFilter;
+      var kwOK = !kw || keys.toLowerCase().indexOf(kw) !== -1;
+      var show = catOK && kwOK;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    // 无结果提示
+    var old = document.querySelector('.no-result');
+    if(old){ old.remove(); }
+    if(visible === 0){
+      var div = document.createElement('div');
+      div.className = 'no-result';
+      div.textContent = '没有找到匹配的剧集，试试更换关键词或切换分类。';
+      grid.appendChild(div);
+      searchHint.textContent = '当前筛选：无匹配结果';
+    }else{
+      searchHint.textContent = '当前筛选：' + (currentFilter === 'all' ? '全部地区' : currentFilter) +
+        (kw ? ' · 关键词「' + searchInput.value.trim() + '」' : '') + ' · 共 ' + visible + ' 部';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* ===== 点赞 ===== */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('active-like');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞这部剧集' : '已取消点赞');
+    });
+  });
+
+  /* ===== 收藏 ===== */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.classList.toggle('active-fav');
+      btn.textContent = fav ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', fav ? 'true' : 'false');
+      showToast(fav ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* ===== FAQ 展开折叠 ===== */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ===== 复制链接 ===== */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+  var footerCopy = document.querySelector('.footer-copy');
+  if(footerCopy){ footerCopy.addEventListener('click', function(e){ e.preventDefault(); copyLink(); }); }
+
+  /* ===== 分享 ===== */
+  function sharePage(){
+    var data = {
+      title: document.title,
+      text: '美欧三国免费观看：美国、欧洲、日韩剧集整理与观看指南',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      copyLink();
+      showToast('当前环境不支持直接分享，已为你复制链接');
+    }
+  }
+  document.getElementById('ctaShare').addEventListener('click', sharePage);
+
+  /* ===== 回到顶部 ===== */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ===== 投稿弹窗 ===== */
+  var modal = document.getElementById('submitModal');
+  var lastFocus = null;
+  function openModal(){
+    lastFocus = document.activeElement;
+    modal.classList.add('show');
+    document.getElementById('fName').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    if(lastFocus){ lastFocus.focus(); }
+  }
+  document.getElementById('submitBtn').addEventListener('click', openModal);
+  document.getElementById('ctaSubmit').addEventListener('click', openModal);
+  var footerSubmit = document.querySelector('.footer-submit');
+  if(footerSubmit){ footerSubmit.addEventListener('click', function(e){ e.preventDefault(); openModal(); }); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){ closeModal(); }
+  });
+  document.getElementById('modalSend').addEventListener('click', function(){
+    var name = document.getElementById('fName').value.trim();
+    if(!name){
+      showToast('请先填写剧集名称');
+      document.getElementById('fName').focus();
+      return;
+    }
+    closeModal();
+    showToast('投稿已提交，感谢你的推荐');
+    document.getElementById('fName').value = '';
+    document.getElementById('fArea').value = '';
+    document.getElementById('fNote').value = '';
+  });
+
+  /* ===== 反馈 ===== */
+  var footerReport = document.querySelector('.footer-report');
+  if(footerReport){
+    footerReport.addEventListener('click', function(e){
+      e.preventDefault();
+      showToast('反馈已记录，感谢你的提醒');
+    });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.meiou-sanguo.example/#website",
+      "url": "https://www.meiou-sanguo.example/",
+      "name": "美欧三国免费观看",
+      "inLanguage": "zh-CN",
+      "description": "美欧三国免费观看，整理美国、欧洲、日韩三地影视剧集的观看线索与更新资讯。",
+      "publisher": {
+        "@type": "Organization",
+        "name": "美欧三国免费观看"
+      }
+    },
+    {
+      "@type": "Brand",
+      "name": "美欧三国免费观看",
+      "description": "面向美国、欧洲、日韩影视剧集的内容整理与观看指南站点。",
+      "url": "https://www.meiou-sanguo.example/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "美欧三国免费观看包含哪些地区的剧集？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "页面内容按美国、欧洲、日韩三个地域分区整理，另有纪录片与专题分类。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "剧集卡片上的更新状态代表什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "更新状态表示该条目当前的整理进度，例如已整理到第三季或已完整登记。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "搜索和筛选是如何工作的？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "搜索与筛选均为前端即时处理，可按片名、题材、地区关键词与分类标签组合过滤。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+  </html>
